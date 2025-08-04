@@ -1,0 +1,1 @@
+# An ignite react native, parse-server, mobx with google sign in authentication template
